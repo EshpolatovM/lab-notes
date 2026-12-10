@@ -1,0 +1,8 @@
+*.o
+*.s
+*.out
+app
+badfd
+t1
+t2
+t3
