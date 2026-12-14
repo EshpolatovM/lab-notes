@@ -28,6 +28,7 @@ static void sys_exit(long code)
     syscall1(60, code);
 }
 
+__attribute__((force_align_arg_pointer))
 void _start(void)
 {
     char msg[] = "Salom, kernel!\n";      // 16 bayt: 15 ta harf + '\0'
